@@ -1,5 +1,9 @@
 # Controle de versões — Automação API (Cypress)
 
+## API-QA 1.2.1 · 10/12/2026
+
+O workflow usa `actions/checkout@v7.0.1` e `actions/setup-node@v7.2.0`, que executam em Node.js 24. O job continua instalando Node.js 22 para o projeto, com `npm ci`, testes de contrato e Cypress em Electron.
+
 ## API-QA 1.1.0 — 14/11/2026
 
 - Dependências Cypress (`node_modules/`) removidas da árvore atual, mantendo manifests e lockfile.
