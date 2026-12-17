@@ -25,6 +25,18 @@ npm run test:cypress
 
 O serviço de demonstração é iniciado na porta local `3009`.
 
+Se precisar de outra porta, defina `PORT` no terminal da API e `CYPRESS_BASE_URL` no terminal do Cypress com o mesmo endereço local. No PowerShell, use estes dois comandos em terminais separados.
+
+```powershell
+$env:PORT = '3010'
+npm run demo:api
+```
+
+```powershell
+$env:CYPRESS_BASE_URL = 'http://127.0.0.1:3010'
+npm run test:cypress
+```
+
 ## Cenários automatizados
 
 - Disponibilidade do serviço (liveness).
