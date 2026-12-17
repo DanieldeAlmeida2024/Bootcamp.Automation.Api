@@ -26,6 +26,7 @@ python -m unittest discover -s tests -p "test_documentacao.py" -v
 | API-T07 | JSON malformado, mesmo pequeno | Resposta HTTP 400 |
 | API-T08 | Senha incorreta | Resposta HTTP 401, sem `token` |
 | API-E01 | Contrato HTTP no Cypress local | `cypress/e2e/login-demo.cy.js` |
+| API-E02 | Cypress usa porta alternativa | CI inicia a fixture na porta 3010 e aponta `CYPRESS_BASE_URL` para ela |
 
 Os testes não requerem servidor de autenticação real nem serviço externo. O limite controla a memória retida durante o recebimento do JSON; **não** substitui rate limiting, identidade/autorização, autenticação real ou um reverse proxy com controle de conexões.
 
